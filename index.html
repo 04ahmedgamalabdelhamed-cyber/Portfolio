@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Ahmed Gamal Abd-Elhamed | Architect and BIM</title>
+<meta name="description" content="Portfolio of Ahmed Gamal Abd-Elhamed, architect and BIM specialist: 21 architecture, landscape, competition and interactive projects.">
+<meta property="og:title" content="Ahmed Gamal Abd-Elhamed, architect and BIM specialist">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2317262b'/%3E%3Cpath d='M9 25V13a7 7 0 0 1 14 0v12' fill='none' stroke='%23f3cdc1' stroke-width='4'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300..700&display=swap">
+<style>
+/* Petrol ink, white sheet, blush and rust: the same family as the printed portfolio */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1a1e);--ink:light-dark(#17262b,#eef2f2);--soft:light-dark(#46575d,#b4c1c4);--line:light-dark(#cdd5d7,#33454b);--tint:light-dark(#f7e3dc,#1c2c32);--rust:light-dark(#a63f28,#f0a48f);--deep:#17262b;--blush:#f3cdc1}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,figure{margin:0}h1,h2,h3{line-height:1.08;letter-spacing:-.02em;font-weight:650;text-wrap:balance}
+h1{font-size:clamp(36px,5.4vw,64px)}h2{font-size:clamp(30px,3.6vw,44px)}h3{font-size:20px;line-height:1.25;letter-spacing:-.01em}
+img{max-width:100%;display:block}a{color:inherit}p{max-width:66ch}
+.band{padding-block:clamp(48px,7vw,96px)}.band,nav,footer,.pad{padding-inline:max(16px,calc((100% - 1240px)/2),4vw)}
+button,.btn{font:600 16px/1 Archivo,Arial,sans-serif;min-height:46px;padding:0 20px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}[hidden]{display:none!important}
+.soft{color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px 26px;height:62px}
+nav a{text-decoration:none;font-weight:500;font-size:16px;line-height:44px;white-space:nowrap}nav a:hover{color:var(--rust)}
+nav a:first-child{font-weight:700;margin-right:auto}
+@media(max-width:760px){nav{gap:16px}nav .m{display:none}}
+</style>
+<nav aria-label="Main"><a href="#home">Ahmed Gamal</a><a href="#work">Projects</a><a class="m" href="#about">About</a><a class="m" href="#experience">Experience</a><a class="m" href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+
+<main id="homeview">
+<style>
+.hero{background:var(--deep);color:#fff}
+.hero>img{width:100%;height:clamp(230px,46vh,520px);object-fit:cover;object-position:50% 55%}
+.who{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,4vw,56px);padding-bottom:clamp(36px,5vw,64px)}
+.who>img{width:100%;aspect-ratio:4/5;object-fit:cover;margin-top:clamp(-150px,-11vw,-70px);border:6px solid var(--deep);position:relative}
+.who>div{padding-top:clamp(24px,3vw,40px)}
+.who .role{font-size:clamp(20px,2.2vw,26px);line-height:1.3;color:var(--blush);margin-top:12px;font-weight:500}
+.who .lead{margin-top:18px;color:#d3dcdd}
+.who .go{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.who .btn{color:#fff;border-color:#5b6f76}.who .btn:first-child{background:var(--blush);color:var(--deep);border-color:var(--blush)}
+@media(max-width:620px){.who{grid-template-columns:minmax(0,1fr);gap:0}.who>img{width:46%;margin-top:-90px}}
+</style>
+<header class="hero" id="home">
+<img src="img/basra_night.webp" alt="Night view of the entrance court of the Basra institutional complex">
+<div class="who pad"><img src="img/ahmed.webp" alt="Portrait of Ahmed Gamal Abd-Elhamed"><div>
+<h1>Ahmed Gamal Abd-Elhamed</h1><p class="role">Architect and BIM specialist, Giza, Egypt</p>
+<p class="lead">I work across design and delivery: concept and urban studies at one end, BIM coordination and shop drawings at the other. I also build Unreal Engine presentations that let clients walk through a BIM model.</p>
+<div class="go"><a class="btn" href="#work">See the projects</a><a class="btn" href="#contact">Get in touch</a></div>
+</div></div></header>
+
+<style>
+#filters{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 28px}#filters button{min-height:44px;padding:0 16px;font-weight:500}
+#filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 22px}
+#grid a{text-decoration:none;display:flex;flex-direction:column}
+#grid img{width:100%;aspect-ratio:3/2;object-fit:cover;background:var(--tint)}
+#grid .pic{overflow:hidden}#grid img{transition:transform .5s}#grid a:hover img{transform:scale(1.035)}
+#grid h3{margin-top:14px}#grid a:hover h3{color:var(--rust)}#grid p{color:var(--soft);font-size:16px;line-height:1.45;margin-top:3px}
+#grid .big{grid-column:span 2;grid-row:span 2}#grid .big .pic{flex:1}#grid .big img{height:100%;aspect-ratio:auto}#grid .big h3{font-size:28px}
+@media(max-width:900px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}#grid .big{grid-row:auto}#grid .big img{aspect-ratio:16/9;height:auto}}
+@media(max-width:520px){#grid{grid-template-columns:minmax(0,1fr);gap:28px}#grid .big{grid-column:auto}#grid .big h3{font-size:22px}}
+</style>
+<section class="band" id="work"><h2>Projects</h2><div id="filters" role="group" aria-label="Filter projects"></div><div id="grid"></div></section>
+
+<style>
+#about{background:var(--tint)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(28px,5vw,80px)}
+#about .t p+p{margin-top:16px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 20px}
+.nums b{display:block;font-size:clamp(44px,6vw,76px);font-weight:300;line-height:1;letter-spacing:-.04em;color:var(--rust)}.nums span{font-size:16px;line-height:1.35;display:block;margin-top:6px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:400px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="about"><div class="two"><div class="t"><h2 style="margin-bottom:22px">About</h2>
+<p>My projects include schools, hospitals, malls, factories, tourism sites and public landscape in Egypt, Iraq, Libya, Saudi Arabia, South Sudan, Tanzania and Albania.</p>
+<p>Certified engineer. Member of the Egyptian Engineers Syndicate and the Saudi Council of Engineers.</p></div>
+<div class="nums"><div><b>34</b><span>architecture projects</span></div><div><b>14</b><span>landscape projects</span></div><div><b>12</b><span>urban design projects</span></div><div><b>5</b><span>interior design projects</span></div><div><b>12</b><span>design competitions</span></div><div><b>10</b><span>countries</span></div></div></div></section>
+
+<style>
+.job{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr) minmax(0,1.7fr);gap:6px 32px;padding:26px 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:2px solid var(--ink);margin-top:28px}.job time{font-weight:650;color:var(--rust)}
+.job ul{padding-left:20px;color:var(--soft)}.job li+li{margin-top:8px}
+@media(max-width:820px){.job{grid-template-columns:minmax(0,1fr)}.job ul{margin-top:8px}}
+</style>
+<section class="band" id="experience"><h2>Experience</h2>
+<div class="job"><time>2025 to present</time><div><h3>Nudhum Al-Benaa Consultancy (NBC)</h3><p class="soft">Architect, BIM</p></div><ul><li>IFC drawings at LOD 350 for six buildings of the Hai El-Reda school complex in Basra.</li><li>Navisworks coordination of architecture, structure, electrical and mechanical across all six.</li><li>An Unreal Engine project explorer fed by BIM data and linked to a web platform.</li></ul></div>
+<div class="job"><time>2024 to 2025</time><div><h3>Mentor Group for Engineering Consultations</h3><p class="soft">Architect and technical office</p></div><ul><li>All project phases, from site analysis and zoning to IFC deliverables and shop drawings.</li><li>Decent Life (Haya Karima) hospitals: healthcare planning, model development and shop drawings.</li><li>Sokhna cruise terminal, Tanta hemodialysis hospital and a stadium in Tanzania.</li></ul></div>
+<div class="job"><time>2023 to 2024</time><div><h3>Al-Masry Office</h3><p class="soft">Architect, landscape and urban design</p></div><ul><li>Led architectural and interior tasks and helped the office grow its architectural services.</li><li>Concepts for two large Sharm El-Sheikh tourism sites and the Ezbet El-Qeblia redevelopment.</li><li>Landscape for 13 squares on Tripoli’s third ring road, and more than five small malls.</li></ul></div>
+<div class="job"><time>2019 to 2023</time><div><h3>Fonoun Academy</h3><p class="soft">Instructor</p></div><ul><li>Taught architectural drawing to more than 200 students and developed the curriculum.</li><li>Trained and supported new staff.</li></ul></div>
+</section>
+
+<style>
+#skills{background:var(--deep);color:#fff}#skills .soft,#skills li{color:#d3dcdd}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(24px,4vw,56px);margin-top:32px}
+.three h3{color:var(--blush);padding-bottom:12px;border-bottom:1px solid #5b6f76;margin-bottom:14px}.three ul{list-style:none;padding:0}.three li{padding:5px 0;line-height:1.45}.three li b{color:#fff;font-weight:600}
+#sw li{display:flex;justify-content:space-between;gap:12px}
+@media(max-width:860px){.three{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="skills"><h2>Skills and competitions</h2><div class="three">
+<div><h3>Software</h3><ul id="sw"></ul></div>
+<div><h3>Technical</h3><ul><li>Concept and schematic design reports</li><li>BIM coordination and data integration</li><li>IFC drawings, LOD 350 to 400</li><li>Tender packages and shop drawings</li><li>Softscape and hardscape design</li><li>Urban regulations and ministerial codes</li><li>Estidama report preparation</li><li>Climate-responsive design</li><li>Lighting design and projection mapping</li><li>Interactive design in Unreal Engine</li><li>Architectural visualization</li></ul></div>
+<div><h3>Competitions</h3><ul><li><b>Light Upon Light 2022</b><br>Fifth place, Sakakini Palace lighting concept</li><li><b>Jacques Rougerie Foundation Awards 2022</b><br>Prix Focus, research center</li><li><b>Great Green Wall</b><br>Flood-resilient village in South Sudan</li><li><b>Architecture and Arts International</b><br>A building drawn from Al-Sirah Al-Hilaliyyah</li><li><b>Also entered</b><br>Velux 2022, Lunawood Urban Challenge, Farouk Hosny Foundation</li></ul><p class="soft" style="margin-top:14px">12 entries in total, with several honorable mentions.</p></div>
+</div></section>
+
+<style>
+#more div.r{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.9fr) minmax(0,1.6fr);gap:4px 28px;padding:16px 0;border-top:1px solid var(--line)}#more .r b{font-weight:650}#more .r span{color:var(--soft)}
+@media(max-width:700px){#more div.r{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="more"><h2 style="margin-bottom:28px">Further projects I took part in</h2><div id="rows"></div></section>
+</main>
+
+<style>
+#pv .top>img{width:100%;height:clamp(260px,62vh,720px);object-fit:cover;background:var(--tint)}
+#pv .top>img.draw{object-fit:contain;background:#fff}
+#pv .hd{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px clamp(28px,5vw,80px);padding-block:clamp(32px,4vw,56px)}
+#pv h1{font-size:clamp(34px,4.6vw,56px)}#pv .hd .two2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 36px;margin-top:30px}#pv .hd h3{margin-bottom:6px}
+#pv dl{margin:0;border-top:2px solid var(--ink)}#pv dl div{display:grid;grid-template-columns:minmax(0,7.4em) minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}#pv dt{color:var(--soft)}#pv dd{margin:0;font-weight:600}
+#pv .sec{padding-block:clamp(26px,3.4vw,48px)}#pv .sec h2{font-size:clamp(26px,2.8vw,34px);margin-bottom:12px}#pv .sec>p+p{margin-top:12px}
+.row{display:flex;gap:18px;margin-top:24px;align-items:flex-start}.row figure{position:relative}
+.row button{display:block;width:100%;min-height:0;padding:0;border:0;position:relative;cursor:zoom-in;background:#fff}.row button img{width:100%;height:auto}
+.row figcaption{font-size:15px;line-height:1.4;color:var(--soft);margin-top:8px}
+.pin{position:absolute;width:32px;height:32px;margin:-16px;border-radius:50%;background:#a63f28;color:#fff;font:700 16px/32px Archivo,Arial,sans-serif;text-align:center}
+.key{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px 32px;margin-top:24px;padding:0;list-style:none}.key li{display:flex;gap:12px;line-height:1.45}
+.key i{flex:none;width:28px;height:28px;font:700 15px/28px Archivo,Arial,sans-serif;text-align:center;background:#a63f28;color:#fff;border-radius:50%}.key i.c{border-radius:0;border:1px solid var(--ink)}
+.modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:24px;color:#17262b}.modes>div{background:#eef1f1;padding:18px}.modes u{display:block;text-decoration:none;padding:10px 12px;font-size:15px;line-height:1.35}.modes .g{display:flex;gap:5px;margin-top:5px}.modes .g u{flex:1;height:120px;font-weight:650}.modes p{font-size:16px;line-height:1.45;margin-top:12px}
+.svgbox{margin-top:24px;background:#fff;padding:16px}.svgbox svg{width:100%;height:auto;display:block;max-height:640px}
+#pv .nx{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;border-top:1px solid var(--line);padding-block:28px}#pv .nx a{text-decoration:none}#pv .nx a:last-child{text-align:right}#pv .nx a:hover b{color:var(--rust)}#pv .nx b{display:block;font-size:clamp(19px,2.2vw,26px);line-height:1.2}
+.back{padding-block:14px}.back a{font-weight:600;line-height:44px;text-decoration:none}
+@media(max-width:820px){#pv .hd{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.row{flex-direction:column}.row figure{flex:none!important;width:100%}#pv .hd .two2,.modes{grid-template-columns:minmax(0,1fr)}.modes .g u{height:70px}}
+</style>
+<main id="pv" hidden></main>
+
+<style>
+footer{background:var(--deep);color:#fff;padding-block:clamp(44px,6vw,84px)}footer .two{align-items:start}
+footer dl{margin:0}footer dl div{display:grid;grid-template-columns:minmax(0,7em) minmax(0,1fr);gap:4px 16px;padding:13px 0;border-top:1px solid #4a5e65;align-items:center}footer dt{color:#b4c1c4}footer dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+footer .go{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}footer button,footer .btn{color:#fff;border-color:#5b6f76}footer #copy{background:var(--blush);color:var(--deep);border-color:var(--blush)}
+@media(max-width:420px){footer dl div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer id="contact"><div class="two"><div><h2>Contact</h2><p style="margin-top:14px;color:#d3dcdd">For design, BIM coordination, shop drawings or an interactive presentation of your project.</p></div>
+<div><dl><div><dt>Email</dt><dd><a href="mailto:04.ahmed.gamal.abdelhamed@gmail.com" id="mail">04.ahmed.gamal.abdelhamed@gmail.com</a></dd></div><div><dt>Phone</dt><dd><a href="tel:+201020478334">+20 102 047 8334</a></dd></div><div><dt>Location</dt><dd>Al-Haram, Giza, Egypt</dd></div></dl>
+<div class="go"><button id="copy">Copy email</button><a class="btn" href="https://q.me-qr.com/h9o0kd42" target="_blank" rel="noopener">Behance</a><a class="btn" href="https://q.me-qr.com/r02uklp7" target="_blank" rel="noopener">Online portfolio</a></div></div></div></footer>
+
+<style>
+#box{border:0;padding:0;width:100vw;height:100%;max-width:none;max-height:none;background:#0b1215;color:#fff}#box::backdrop{background:#0b1215}
+#box[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}#box .bar{display:flex;gap:8px;align-items:center;padding:8px 12px}#box .bar p{flex:1;max-width:none;font-size:15px;line-height:1.35}#box button{color:#fff;border-color:#5b6f76;min-height:44px;padding:0 14px}
+#pan{overflow:auto;display:grid;place-items:center;background:#fff;touch-action:pan-x pan-y}#pan img{max-width:100%;max-height:100%;object-fit:contain;cursor:zoom-in;width:100%;height:100%}#pan.z{place-items:start}#pan.z img{max-width:none;max-height:none;width:var(--w);height:auto;cursor:zoom-out}
+@media(max-width:560px){#box .bar p{display:none}#box .bar{justify-content:space-between}#box button{padding:0 11px}}
+</style>
+<dialog id="box" aria-label="Enlarged image"><div class="bar"><p id="cap"></p><button id="pz">Zoom in</button><button id="pp" aria-label="Previous image">Back</button><button id="pn" aria-label="Next image">Next</button><button id="px">Close</button></div><div id="pan"><img id="im" alt=""></div></dialog>
+
+<script src="dims.js"></script><script src="projects.js"></script>
+<script>{
+const $=i=>document.getElementById(i),im=n=>`img/${n}.webp`;
+const CATS=['All','Architecture and BIM','Landscape and urban','Competitions','Interactive'];
+$('sw').innerHTML=['Revit, AutoCAD, Lumion, Office|Professional','Navisworks, Twinmotion, Photoshop|Advanced','Unreal Engine, InDesign, After Effects, SketchUp, GIMP|Intermediate'].flatMap(x=>{const[a,b]=x.split('|');return a.split(', ').map(n=>`<li><b>${n}</b><span>${b}</span></li>`)}).join('');
+$('rows').innerHTML=MORE.map(r=>`<div class="r"><b>${r[0]}</b><span>${r[1]}</span><span>${r[2]}</span></div>`).join('');
+$('filters').innerHTML=CATS.map((c,i)=>`<button aria-pressed="${!i}" data-c="${c}">${c}</button>`).join('');
+const cards=c=>{const L=PROJECTS.filter(p=>c==='All'||p.cat===c);$('grid').innerHTML=L.map((p,i)=>`<a href="#${p.id}"${c==='All'&&!i?' class="big"':''}><div class="pic"><img src="t/${p.thumb||p.hero}.webp" alt="" loading="lazy"></div><h3>${p.title}</h3><p>${p.place}</p></a>`).join('')};
+cards('All');
+$('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;for(const x of $('filters').children)x.setAttribute('aria-pressed',x===b);cards(b.dataset.c)});
+const fig=f=>{const[n,cap,pins]=f,[w,h]=DIMS[n];return`<figure style="flex:${(w/h).toFixed(3)} 1 0"><button data-n="${n}" data-cap="${cap}"><img src="${im(n)}" width="${w}" height="${h}" alt="${cap}" loading="lazy">${(pins||[]).map(([k,x,y])=>`<span class="pin" style="left:${x}%;top:${y}%">${k}</span>`).join('')}</button><figcaption>${cap}</figcaption></figure>`};
+const sec=s=>`<section class="sec pad">${s.h?`<h2>${s.h}</h2>`:''}${(s.p||[]).map(t=>`<p class="soft">${t}</p>`).join('')}${s.html||''}${(s.rows||[]).map(r=>`<div class="row">${r.map(fig).join('')}</div>`).join('')}${s.key?`<ul class="key">${s.key.map(([a,t])=>`<li>${a[0]==='#'?`<i class="c" style="background:${a}"></i>`:`<i>${a}</i>`}<span>${t}</span></li>`).join('')}</ul>`:''}</section>`;
+const open=p=>{const i=PROJECTS.indexOf(p),N=PROJECTS.length,a=PROJECTS[(i+N-1)%N],b=PROJECTS[(i+1)%N];
+$('pv').innerHTML=`<div class="pad back"><a href="#work">← All projects</a></div><div class="top"><img${p.draw?' class="draw"':''} src="${im(p.hero)}" alt="${p.alt}"></div><div class="hd pad"><div><h1>${p.title}</h1><div class="two2">${p.intro.map(([h,t])=>`<div><h3>${h}</h3><p class="soft">${t}</p></div>`).join('')}</div></div><dl>${p.facts.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></div>${p.secs.map(sec).join('')}<div class="nx pad"><a href="#${a.id}"><span class="soft">Previous</span><b>${a.title}</b></a><a href="#${b.id}"><span class="soft">Next</span><b>${b.title}</b></a></div>`};
+const route=()=>{const h=location.hash.slice(1),p=PROJECTS.find(x=>x.id===h);if(h==='contact'){$('contact').scrollIntoView();return}
+$('homeview').hidden=!!p;$('pv').hidden=!p;if(p){open(p);scrollTo({top:0,behavior:'instant'})}else{$('pv').innerHTML='';const t=h&&$(h);t?t.scrollIntoView({behavior:'instant'}):scrollTo({top:0,behavior:'instant'})}};
+addEventListener('hashchange',route);if(location.hash)route();
+let set=[],k=0;const show=()=>{const b=set[k];$('pan').className='';$('pz').textContent='Zoom in';$('im').src=im(b.dataset.n);$('im').alt=$('cap').textContent=b.dataset.cap};
+const zoom=()=>{const z=$('pan').classList.toggle('z');$('pan').style.setProperty('--w',Math.max($('im').naturalWidth,innerWidth*1.8)+'px');$('pz').textContent=z?'Zoom out':'Zoom in'};
+const step=d=>{k=(k+d+set.length)%set.length;show()};
+$('pv').addEventListener('click',e=>{const b=e.target.closest('button[data-n]');if(!b)return;set=[...$('pv').querySelectorAll('button[data-n]')];k=set.indexOf(b);show();$('box').showModal()});
+$('px').onclick=()=>$('box').close();$('pp').onclick=()=>step(-1);$('pn').onclick=()=>step(1);$('pz').onclick=$('im').onclick=zoom;
+$('box').addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('mail').textContent);$('copy').textContent='Copied'}catch{$('copy').textContent='Select the address to copy'}setTimeout(()=>$('copy').textContent='Copy email',2000)};
+}</script>
+</body></html>
