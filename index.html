@@ -43,8 +43,8 @@ nav a:first-child{font-weight:700;margin-right:auto}
 @media(max-width:620px){.who{grid-template-columns:minmax(0,1fr);gap:0}.who>img{width:46%;margin-top:-90px}}
 </style>
 <header class="hero" id="home">
-<img src="img/basra_night.webp" alt="Night view of the entrance court of the Basra institutional complex">
-<div class="who pad"><img src="img/ahmed.webp" alt="Portrait of Ahmed Gamal Abd-Elhamed"><div>
+<img src="basra_night.webp" alt="Night view of the entrance court of the Basra institutional complex">
+<div class="who pad"><img src="ahmed.webp" alt="Portrait of Ahmed Gamal Abd-Elhamed"><div>
 <h1>Ahmed Gamal Abd-Elhamed</h1><p class="role">Architect and BIM specialist, Giza, Egypt</p>
 <p class="lead">I work across design and delivery: concept and urban studies at one end, BIM coordination and shop drawings at the other. I also build Unreal Engine presentations that let clients walk through a BIM model.</p>
 <div class="go"><a class="btn" href="#work">See the projects</a><a class="btn" href="#contact">Get in touch</a></div>
@@ -153,12 +153,12 @@ footer .go{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}footer button,fo
 
 <script src="dims.js"></script><script src="projects.js"></script>
 <script>{
-const $=i=>document.getElementById(i),im=n=>`img/${n}.webp`;
+const $=i=>document.getElementById(i),im=n=>`${n}.webp`;
 const CATS=['All','Architecture and BIM','Landscape and urban','Competitions','Interactive'];
 $('sw').innerHTML=['Revit, AutoCAD, Lumion, Office|Professional','Navisworks, Twinmotion, Photoshop|Advanced','Unreal Engine, InDesign, After Effects, SketchUp, GIMP|Intermediate'].flatMap(x=>{const[a,b]=x.split('|');return a.split(', ').map(n=>`<li><b>${n}</b><span>${b}</span></li>`)}).join('');
 $('rows').innerHTML=MORE.map(r=>`<div class="r"><b>${r[0]}</b><span>${r[1]}</span><span>${r[2]}</span></div>`).join('');
 $('filters').innerHTML=CATS.map((c,i)=>`<button aria-pressed="${!i}" data-c="${c}">${c}</button>`).join('');
-const cards=c=>{const L=PROJECTS.filter(p=>c==='All'||p.cat===c);$('grid').innerHTML=L.map((p,i)=>`<a href="#${p.id}"${c==='All'&&!i?' class="big"':''}><div class="pic"><img src="t/${p.thumb||p.hero}.webp" alt="" loading="lazy"></div><h3>${p.title}</h3><p>${p.place}</p></a>`).join('')};
+const cards=c=>{const L=PROJECTS.filter(p=>c==='All'||p.cat===c);$('grid').innerHTML=L.map((p,i)=>`<a href="#${p.id}"${c==='All'&&!i?' class="big"':''}><div class="pic"><img src="t_${p.thumb||p.hero}.webp" alt="" loading="lazy"></div><h3>${p.title}</h3><p>${p.place}</p></a>`).join('')};
 cards('All');
 $('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;for(const x of $('filters').children)x.setAttribute('aria-pressed',x===b);cards(b.dataset.c)});
 const fig=f=>{const[n,cap,pins]=f,[w,h]=DIMS[n];return`<figure style="flex:${(w/h).toFixed(3)} 1 0"><button data-n="${n}" data-cap="${cap}"><img src="${im(n)}" width="${w}" height="${h}" alt="${cap}" loading="lazy">${(pins||[]).map(([k,x,y])=>`<span class="pin" style="left:${x}%;top:${y}%">${k}</span>`).join('')}</button><figcaption>${cap}</figcaption></figure>`};
